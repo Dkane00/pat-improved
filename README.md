@@ -10,3 +10,7 @@ This branch only holds these images; it is not part of the PR's code.
 
 `screenshots/review-2026-12-15/` holds before/after pairs for the changes made
 after the 2026-12-15 review.
+
+`screenshots/review-2026-12-19/` holds before/after pairs for the changes made
+after the 2026-12-19 review (offline maps and the text-template editor). The
+position report uses a made-up position near FN31pr.
