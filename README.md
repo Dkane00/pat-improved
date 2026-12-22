@@ -14,3 +14,7 @@ after the 2026-12-15 review.
 `screenshots/review-2026-12-19/` holds before/after pairs for the changes made
 after the 2026-12-19 review (offline maps and the text-template editor). The
 position report uses a made-up position near FN31pr.
+
+`screenshots/review-2026-12-20/` holds before/after pairs for the phone-width
+fixes made after the 2026-12-20 comments (375x812 viewport). The TO/CC
+addresses in the template editor come from the Oregon form template itself.
